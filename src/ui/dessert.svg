@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 126" aria-hidden="true">
+  <defs>
+    <linearGradient id="cream" x2="0" y2="1">
+      <stop stop-color="#fffde8"/><stop offset="1" stop-color="#ffd7bc"/>
+    </linearGradient>
+    <linearGradient id="batter" x2="0" y2="1">
+      <stop stop-color="#ffef94"/><stop offset=".65" stop-color="#ffbc43"/><stop offset="1" stop-color="#ec6622"/>
+    </linearGradient>
+    <linearGradient id="maple" x2="0" y2="1">
+      <stop stop-color="#ff9810"/><stop offset="1" stop-color="#b9260c"/>
+    </linearGradient>
+    <g id="sponge" stroke-linejoin="round">
+      <rect x="-48" y="-19" width="96" height="19" rx="4" stroke="#531f37" stroke-width="3" fill="url(#batter)"/>
+      <path d="M-46 -11H46" stroke="#ee2454" stroke-width="7"/>
+      <path d="M-47 -19Q-45 -23 -33 -22H39Q49 -22 48 -16Q47 -12 41 -13H28Q24 -13 24 -9C24 -4 17 -4 17 -9Q17 -13 12 -13H-12Q-16 -13 -16 -10C-16 -6 -23 -6 -23 -10Q-23 -13 -28 -13H-45Q-51 -13 -47 -19Z" fill="url(#cream)" stroke="#aa3852" stroke-width="1.6"/>
+      <path d="M-41 -18h26m24 0h16" stroke="white" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-39 -4h6m3 0h2m19 0h4m37 0h7" stroke="#ffeaa3" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <g id="flapjack" stroke-linecap="round">
+      <rect x="-48" y="-18" width="96" height="18" rx="9" stroke="#59242c" stroke-width="3.5" fill="url(#batter)"/>
+      <ellipse cy="-15" rx="45" ry="6.5" fill="#e5781a" stroke="#8c3322" stroke-width="2"/>
+      <ellipse cy="-16" rx="39" ry="4.6" fill="#ffad2a"/>
+      <path d="M-37 -15l5 -1m9 -1h2m38 -1h7m7 2h3" stroke="#ffe79b" stroke-width="2.5"/>
+      <path d="M-37 -7h10m5 0h3m29 0h20" stroke="#ffe078" stroke-width="3"/>
+    </g>
+    <g id="dessert-layer">
+      <use style="display:var(--sponge)" href="#sponge"/>
+      <use style="display:var(--flapjack)" href="#flapjack"/>
+    </g>
+    <g id="finisher">
+      <use href="#dessert-layer"/>
+      <g style="display:var(--sponge)" stroke-linejoin="round">
+        <path d="M-45 -20Q-40 -30 -33 -25Q-23 -36 -14 -25Q-8 -32 2 -24Q14 -36 24 -26Q35 -31 44 -20Z" fill="url(#cream)" stroke="#b63854" stroke-width="2"/>
+        <path d="M-12 -28C-11 -39 9 -38 11 -29C12 -23 4 -16 0 -16Q-10 -18 -12 -28Z" stroke="#901538" fill="#fb2551" stroke-width="2.3"/>
+        <path d="M-9 -35L-3 -34L-1 -39L2 -35L10 -36L6 -31L-3 -30Z" fill="#67de4f" stroke="#246b3a" stroke-width="1.8"/>
+        <path d="M-7 -28l2 3m8 -2l-1 2m-2 2v2" stroke="#fff1bc" stroke-width="2.3" stroke-linecap="round"/>
+      </g>
+      <g style="display:var(--flapjack)" stroke-linejoin="round">
+        <path d="M-42 -13C-42 -23 -17 -21 -5 -22C13 -23 45 -22 43 -14Q40 -10 35 -11H29Q26 -11 26 -6C26 3 16 3 16 -5Q16 -10 11 -10H-11Q-15 -10 -15 -6C-15 -1 -23 -1 -23 -6Q-23 -11 -28 -11Z" fill="url(#maple)" stroke="#993414" stroke-width="1.8"/>
+        <path d="M-34 -16h12m43 8v3" stroke="#ffd679" stroke-width="3" stroke-linecap="round"/>
+        <path d="M-15 -19V-27L-2 -32L14 -28V-21L1 -16Z" fill="#ffcb22" stroke="#aa4b12" stroke-width="2.5"/>
+        <path d="M-14 -27L-2 -32L14 -28L1 -23Z" fill="#fffca3"/>
+      </g>
+    </g>
+    <path id="twinkle" d="M0 -10Q1 -1 8 0Q1 1 0 10Q-1 1 -8 0Q-1 -1 0 -10Z"/>
+  </defs>
+
+  <g id="dessert-plate">
+    <ellipse cy="117" rx="68" ry="7" fill="#1f0e29" opacity=".6"/>
+    <path d="M-65 106H65Q61 118 46 118H-46Q-61 118 -65 106Z" fill="#7eb0cf" stroke="#24162e" stroke-width="3"/>
+    <rect x="-67" y="103" width="134" height="8" rx="4" fill="white" stroke="#432c48" stroke-width="2"/>
+    <path d="M-47 109H47" stroke="#ffba24" stroke-width="3" stroke-linecap="round"/>
+    <use href="#dessert-layer" y="105"/>
+  </g>
+
+  <g id="drop-zone">
+    <rect id="drop-green" fill="#22d989" fill-opacity=".72" stroke="#5affaf" stroke-width="2" stroke-dasharray="5 3" rx="5"/>
+    <rect id="drop-gold" fill="#ffda15" fill-opacity=".85" stroke="#ffec66" stroke-width="2" rx="4"/>
+    <path id="drop-star" d="M0 -9L3 -3L9 -3L4 2L6 8L0 5L-6 8L-4 2L-9 -3L-3 -3Z" fill="#ffed47" stroke="#963807" stroke-width="1.7" stroke-linejoin="round"/>
+  </g>
+  <use id="lower-layer" href="#dessert-layer"/>
+  <use id="upper-layer" href="#finisher"/>
+  <g id="incoming-layer">
+    <use id="plain" href="#dessert-layer"/>
+    <use id="topped" href="#finisher"/>
+  </g>
+  <path id="drop-arrow" d="M-6 0H6V5H12L0 17L-12 5H-6Z" fill="#fffde2" stroke="#25132d" stroke-width="3" stroke-linejoin="round"/>
+
+  <text id="layer-note" x="53" y="99" text-anchor="middle" font-size="19" stroke="#261b33" stroke-width="4" paint-order="stroke"></text>
+  <g id="overhang"><use href="#dessert-layer"/></g>
+  <g id="landing-stars" fill="#fff398" stroke="#ec7809" stroke-width="1">
+    <use href="#twinkle" x="-63" y="-8"/><use href="#twinkle" x="61" y="-20"/>
+    <use href="#twinkle" x="72" y="-1"/><use href="#twinkle" x="-73" y="-28"/>
+  </g>
+</svg>
